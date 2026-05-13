@@ -54,12 +54,7 @@ test()
   std::ostringstream            oss;
   boost::archive::text_oarchive oa(oss, boost::archive::no_header);
   fourier_save.save_transformation_matrices(oa, 0);
-
-  // In other tests, we would here output the string representation of
-  // the object as verification. However, these are floating point objects,
-  // and the string representation may differ across platforms because
-  // they are output in a way that preserves individual bits. Instead,
-  // we will just compare the original and loaded objects directly.
+  deallog << oss.str() << std::endl;
 
   // load expansion object
   std::istringstream            iss(oss.str());

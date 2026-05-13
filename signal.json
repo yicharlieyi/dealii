@@ -1,0 +1,10 @@
+{
+  "test_validation_mode": "subset",
+  "validation_test_files": [
+    "tests/base/utilities_01.cc",
+    "tests/base/point_01.cc",
+    "tests/base/index_set_01.cc"
+  ],
+  "validation_test_file_count": 3,
+  "validation_tests_executed": null
+}
